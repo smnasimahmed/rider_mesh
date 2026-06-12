@@ -1,5 +1,5 @@
 name: rider_mesh
-description: "A new Flutter project."
+description: "Offline peer-to-peer rider voice conferencing app."
 publish_to: 'none'
 version: 0.1.0+1
 
@@ -10,10 +10,35 @@ dependencies:
   flutter:
     sdk: flutter
 
+  # State Management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # WebRTC — Audio engine, Opus codec, AEC, mixing
+  flutter_webrtc: ^0.12.5
+
+  # Device Discovery — Wi-Fi Direct + BLE hybrid
+  nearby_connections: ^4.1.0
+
+  # Background Service — Keep audio alive when screen off
+  flutter_foreground_task: ^8.16.0
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # Utilities
+  uuid: ^4.5.1
+  logger: ^2.5.0
+  equatable: ^2.0.5
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
+  build_runner: ^2.4.13
+  riverpod_generator: ^2.6.1
+  custom_lint: ^0.7.5
+  riverpod_lint: ^2.6.1
 
 flutter:
   uses-material-design: true
